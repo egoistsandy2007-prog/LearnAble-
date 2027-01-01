@@ -1,32 +1,90 @@
-# React + TypeScript + Vite
+# LearnAble
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**AI-Powered Adaptive Learning Platform**
 
-Currently, two official plugins are available:
+LearnAble is a web-based learning platform designed to support students with different learning abilities through personalised, interactive and accessible educational activities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Student Profiles:** Personalised learning based on student details and learning levels.
+- **Numbers & Maths:** Interactive basic mathematics activities.
+- **Communication:** Activities to improve communication skills.
+- **Daily Living Skills:** Practical everyday learning activities.
+- **Object Recognition:** Learn to identify common objects.
+- **AI-Powered Questions:** Age-aware questions with fallback questions.
+- **Voice Assistance:** Spoken instructions, questions and feedback.
+- **Progress Tracking:** Calendar-based learning history and performance.
+- **Teacher Dashboard:** Monitor student learning progress.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the Oxlint configuration
+- React
+- TypeScript
+- Vite
+- Python
+- FastAPI
+- Ollama
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## Project Structure
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+LearnAble/
+├── backend/
+│   ├── main.py
+│   └── requirements.txt
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.tsx
+│   ├── App.css
+│   ├── index.css
+│   ├── main.tsx
+│   └── questions.ts
+├── package.json
+└── README.md
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/egoistsandy2007-prog/LearnAble-.git
+cd LearnAble-
+```
+
+### 2. Install frontend dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the frontend
+
+```bash
+npm run dev
+```
+
+### 4. Set up the backend
+
+```bash
+cd backend
+pip install -r requirements.txt
+```
+
+Start the backend using:
+
+```bash
+uvicorn main:app --reload
+```
+
+Ensure Ollama is installed and the configured model is available if you want AI-generated questions.
+
+## Project Goal
+
+LearnAble aims to make learning more accessible, engaging and personalised by combining technology, voice assistance and adaptive educational activities.
+
+---
+
+**Project:** LearnAble  
+**Repository:** [GitHub](https://github.com/egoistsandy2007-prog/LearnAble-)s
