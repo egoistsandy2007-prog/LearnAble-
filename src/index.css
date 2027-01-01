@@ -1,0 +1,4 @@
+/* System fonts only: works fully offline (no Google Fonts needed). */
+:root{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;text-rendering:optimizeLegibility;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px;background:#f6f8fc}
+body:has(.hc){background:#000}
